@@ -1,3 +1,10 @@
+default:
+    echo uhhh no
+
+# TODO WAIT: is cwd relative to this file or to the file that includes it?
+#make-collection name path:
+
+
 install-role role_path:
     mkdir -p ~/.ansible/roles
     ln -fs {{ absolute_path(join(invocation_directory(), role_path)) }} \
