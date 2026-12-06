@@ -1,5 +1,4 @@
-default:
-    echo uhhh no
+set default-list := true
 
 # TODO WAIT: is cwd relative to this file or to the file that includes it?
 #make-collection name path:
