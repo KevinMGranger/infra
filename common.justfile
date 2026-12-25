@@ -15,7 +15,7 @@ install-role role_path:
 #         ~/.ansible/collections/ansible_collections/{{ replace(name, '.', '/') }}
 
 #    #!/usr/bin/env python
-install-collection path:
+link-collection path:
     #!/usr/bin/env -S uv run --script
     # /// script
     # dependencies = [
